@@ -1,0 +1,26 @@
+name: "Home-Assistant-Matter-Hub (Hyunjinss)"
+version: "2.0.48-local"
+slug: "home-assistant-matter-hub-local"
+description: "Climate(에어컨) 장치 연동 ConstraintError가 해결된 로컬 포크 애드온입니다."
+url: "https://github.com/Hyunjinss/home-assistant-matter-hub-main"
+panel_icon: "mdi:hub"
+panel_title: "Matter Hub"
+homeassistant: "2024.1.0"
+homeassistant_api: true
+host_network: true
+init: false
+arch:
+  - aarch64
+  - amd64
+ingress: true
+ingress_port: 0
+map:
+  - "config:rw"
+options:
+  app_log_level: "info"
+  disable_log_colors: false
+  mdns_network_interface: ""
+schema:
+  app_log_level: "list(silly|debug|info|notice|warn|error|fatal)"
+  disable_log_colors: "bool"
+  mdns_network_interface: "str?"
